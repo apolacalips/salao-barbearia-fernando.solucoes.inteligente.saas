@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+*.bak
+.criefy/
+.agents/
+.timeline.json
+.chat-history.json*
+AGENTS.md
+CLAUDE.md
