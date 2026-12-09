@@ -10,6 +10,19 @@ A página roda 40+ testes no seu navegador (arquivos, módulos, todas as telas, 
 
 Localmente: `node scripts/check.mjs` (análise estática) e `cd public && python3 -m http.server 8080`.
 
+## Link automático no GitHub Pages (grátis)
+1. Crie o repositório no GitHub (público, branch `main`) e envie **todo o conteúdo** deste zip.
+2. No repositório: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. A aba **Actions** roda sozinha: valida → publica → confirma que está no ar (verde = ativo).
+4. Seus links (troque USUARIO e REPOSITORIO):
+   - Sistema: `https://USUARIO.github.io/REPOSITORIO/`
+   - **Confirmar tudo funcionando:** `https://USUARIO.github.io/REPOSITORIO/verificar.html`
+
+Sem Actions? Em Settings → Pages escolha **Deploy from a branch → main / (root)**: o `index.html` da raiz redireciona para `public/` (verificação em `/public/verificar.html`).
+
+## Rodar sem internet / sem servidor
+Dê duplo clique em **`salao-ia-standalone.html`** (arquivo único, tudo embutido). Entre com `fernando@fernandosolucoes.demo` / `demo123`.
+
 ## Publicar grátis — GitHub + Cloudflare Pages
 1. Crie um repositório no GitHub e envie o conteúdo desta pasta (a raiz deve conter `public/`, `supabase/`, `scripts/`).
 2. Cloudflare → **Workers & Pages → Create → Pages → Connect to Git** → escolha o repositório.
@@ -26,6 +39,8 @@ A entrada automática como revendedor foi **desativada** (`public/assets/js/conf
 
 ## Estrutura
 ```
+salao-ia-standalone.html  versão de arquivo único (abre com duplo clique)
+index.html         redireciona para public/ (fallback do GitHub Pages)
 public/            tudo que vai ao ar (saída do Cloudflare Pages)
   index.html       casca do app (CSP, sem CDN)
   verificar.html   página de testes
