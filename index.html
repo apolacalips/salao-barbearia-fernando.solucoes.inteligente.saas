@@ -1,4 +1,43 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=public/"><title>Salão Inteligente IA</title></head>
-<body><p>Abrindo… <a href="public/">clique aqui</a> · <a href="public/verificar.html">verificar</a></p></body></html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#070a16">
+  <meta name="description" content="Salão Inteligente IA — plataforma completa de gestão, agendamento e inteligência artificial para salões de beleza, barbearias e clínicas de estética.">
+  <title>Salão Inteligente IA — Gestão inteligente para salões</title>
+  <link rel="stylesheet" href="assets/vendor/fonts.css">
+  <link rel="stylesheet" href="assets/vendor/tabler-icons.min.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237c5cff'/%3E%3Cpath d='M19 44c4-9 8-18 13-26 5 8 9 17 13 26h-7l-2-4H27l-2 4h-6zm10-10h6l-3-7-3 7z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <div id="app" aria-live="polite">
+    <div class="boot">
+      <div class="boot__mark">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="currentColor"/><path d="M19 44c4-9 8-18 13-26 5 8 9 17 13 26h-7l-2-4H27l-2 4h-6zm10-10h6l-3-7-3 7z" fill="#fff"/></svg>
+      </div>
+      <p class="boot__name">Salão Inteligente <span>IA</span></p>
+      <div class="boot__bar"><span></span></div>
+      <p class="boot__hint">Preparando seu ambiente</p>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="drawer-root"></div>
+  <div id="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <div id="popover-root"></div>
+  <noscript>
+    <div class="noscript">Ative o JavaScript para usar o Salão Inteligente IA.</div>
+  </noscript>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/modules.js"></script>
+  <script src="assets/js/admin.js"></script>
+  <script src="assets/js/public.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/boot.js"></script>
+</body>
+</html>
