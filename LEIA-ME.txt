@@ -1,0 +1,19 @@
+FERNANDO SOLUÇÕES INTELIGENTES
+Pacote atualizado com efeitos avançados no globo SMART BUSINESS.
+
+Arquivos:
+- index.html: página principal
+- style.css: estilos gerais
+- script.js: constelação de fundo, carrossel e formulário
+- orb-fx.css / orb-fx.js: animações do globo, rede de ícones, pulsos, anéis, faíscas e som opcional
+- assets/: imagens usadas pelo site
+
+PUBLICAÇÃO NO GITHUB PAGES:
+1. Extraia o ZIP.
+2. Envie o conteúdo da pasta fernando-solucoes-inteligentes para a raiz do repositório.
+3. Confirme que index.html está na raiz.
+4. Em Settings > Pages, selecione Deploy from a branch e a branch main / root.
+
+O som começa desligado e só funciona depois de o visitante ativar.
+Os efeitos e balões de estados são demonstrativos; não representam pedidos reais.
+O formulário WhatsApp ainda depende da configuração do número comercial em script.js.
